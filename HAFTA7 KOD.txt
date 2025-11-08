@@ -1,0 +1,38 @@
+SELECT        production.stocks.quantity, sales.orders.order_date
+FROM            sales.orders INNER JOIN
+                         production.stocks ON sales.orders.store_id = production.stocks.store_id
+
+
+
+
+
+
+
+SELECT *
+FROM sales.order_items
+WHERE (list_price >500)
+σ list_price>500 (sales_items)
+
+
+
+
+
+SELECT list_price , discount
+from sales.order_items
+π list_price,discount (sales.order_items)
+
+
+
+
+
+SELECT        product_id, discount
+FROM            sales.order_items
+WHERE        (list_price > 2000)
+
+π product_id,discount (σlist_price>2000 (sales.order_items))
+
+
+
+
+
+
